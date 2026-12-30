@@ -40,3 +40,16 @@ footer{border-top:3px solid #16130f;margin-top:50px;padding-top:28px;display:gri
 @media(max-width:800px){.hero,.fitSec,.grid2{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.heroImg img{height:380px}nav{display:none}}
 @media(max-width:430px){.wrap{padding:0 12px 90px}.cards{grid-template-columns:1fr 1fr;gap:10px}.ph img{height:190px}h1{font-size:42px}.logo{font-size:26px}.fitForm{grid-template-columns:1fr}.priceTag{inset-inline-start:8px}.cards .btn{padding:11px 6px;font-size:14px}}
 @media(max-width:340px){.cards{grid-template-columns:1fr}.ph img{height:240px}}
+/* QA fixes 2026-12-30 */
+body{font-family:Inter,"IBM Plex Sans Arabic",system-ui,Arial,sans-serif}
+.fitSec .btn{background:#e8c87a;color:#16130f}
+.pr b{white-space:nowrap}
+.wrap[dir=rtl] .kick{direction:ltr;text-align:right}
+.x{width:44px;height:44px}
+.drawer .line button{padding:10px}
+@media(max-width:430px){header{gap:8px}.logo{font-size:24px}.logo span{font-size:8px;letter-spacing:.16em}.acts{gap:6px}.acts button{padding:8px 11px;font-size:13px;white-space:nowrap}.pr b{font-size:18px}.fitSec{padding:26px 18px}}
+.fitSec>*,.fitForm label,.grid2>*,.form label{min-width:0}
+.fitForm input,.fitForm select,.form input,.form select,.form textarea{width:100%;min-width:0}
+.pr{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.tools>*{min-width:0}
+.tools input,.tools select{max-width:100%;min-width:0}
